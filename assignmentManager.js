@@ -293,11 +293,11 @@ class ClassList {
 }
 
 // =======================
-// Optional: export for Node tests
-// (keeps Gradescope happy if they use require())
+// export for Node tests
 // =======================
 if (typeof module !== "undefined") {
   module.exports = { Assignment, Observer, Student, ClassList };
 }
+
 
 
